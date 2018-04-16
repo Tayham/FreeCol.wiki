@@ -1,14 +1,11 @@
-Group Name
+# Taylor Hamilton, Tyler Howard, Aman Patel, Matt Krause
+
+![Free Col](https://images.sftcdn.net/images/t_optimized,f_auto/p/54aff78a-9b28-11e6-b8c3-00163ed833e7/1667979203/freecol-screenshot.jpg)
 
 
+# COSC 442 - Final Project
 
-<Insert Game Image/Icon>
-
-
-
-Project Name
-
-Software Quality Assurance Plan
+# Software Quality Assurance Plan
 
 
 
@@ -30,7 +27,7 @@ Document History and Distribution
 
 
 
-1.	Revision History
+1. Revision History
 
 Revision #
 Revision Date
