@@ -34,16 +34,16 @@ net.sf.freecol.common.resources
 net.sf.freecol.common.sound  
 net.sf.freecol.common.util  
 net.sf.freecol.metaserver  
-net.sf.freecol.server  
-net.sf.freecol.server.ai  
+net.sf.freecol.server   *
+net.sf.freecol.server.ai  *
 
 ***
 
 **Taylor**  
-net.sf.freecol.server.ai.goal  
-net.sf.freecol.server.ai.mission  
-net.sf.freecol.server.control  
-net.sf.freecol.server.generator  
-net.sf.freecol.server.model  
-net.sf.freecol.server.networking  
+net.sf.freecol.server.ai.goal   *
+net.sf.freecol.server.ai.mission * 
+net.sf.freecol.server.control  *
+net.sf.freecol.server.generator  *
+net.sf.freecol.server.model  *
+net.sf.freecol.server.networking *  
 net.sf.freecol.tools  
