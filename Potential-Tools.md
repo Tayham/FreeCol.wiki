@@ -10,3 +10,4 @@ Codecity
 JIndent  
 JProjectAnalyzer  
 MoreUnit  
+Guitar
