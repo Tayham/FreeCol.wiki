@@ -10,4 +10,5 @@ Codecity
 JIndent  
 SonarLint  
 MoreUnit  
+CheckStyle  
 Guitar
