@@ -13,4 +13,5 @@ MoreUnit
 CheckStyle  
 Guitar  
 Randoop  
-JDependencies
+JDependencies  
+MemberSort - https://marketplace.eclipse.org/content/membersort  
