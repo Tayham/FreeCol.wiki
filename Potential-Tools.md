@@ -12,4 +12,4 @@ SonarLint
 MoreUnit  
 CheckStyle  
 Guitar
-RandDoop
+Randoop
