@@ -13,4 +13,4 @@ MoreUnit
 CheckStyle  
 Guitar  
 Randoop  
-JDepend
+JDependencies
