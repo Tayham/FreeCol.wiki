@@ -11,5 +11,6 @@ JIndent
 SonarLint  
 MoreUnit  
 CheckStyle  
-Guitar
-Randoop
+Guitar  
+Randoop  
+JDepend
