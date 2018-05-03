@@ -19,3 +19,4 @@ Unnecessary Code Detector
 
 **Taylor**  
 Eclipse Code Formatter  
+JArchitect  
