@@ -5,7 +5,6 @@ JProjectAnalyzer
 MoreUnit  
 http://junit-tools.org  
 https://stackoverflow.com/questions/14143680/java-junit-test-generators  
-JArchitect  
 Codecity  
 SonarLint  
 MoreUnit  
