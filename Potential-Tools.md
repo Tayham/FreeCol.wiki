@@ -13,4 +13,6 @@ Guitar
 Randoop  
 JDependencies  
 MemberSort - https://marketplace.eclipse.org/content/membersort  
-jSparrow - Automatical Java Code Improvement  - https://marketplace.eclipse.org/content/jsparrow-automatical-java-code-improvement
+jSparrow - Automatical Java Code Improvement  - https://marketplace.eclipse.org/content/jsparrow-automatical-java-code-improvement  
+EvoSuite - http://www.evosuite.org/documentation/eclipse-plugin/  
+JUnit-Tools  
