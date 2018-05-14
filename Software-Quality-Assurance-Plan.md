@@ -8,19 +8,6 @@
 # Software Quality Assurance Plan
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 Version: (9)	Date: (05/13/2018)
 
 Document History and Distribution
@@ -204,19 +191,27 @@ Each developer is responsible for a number of [packages](https://github.com/Tayh
 (Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
 
 ## 8.1 Hardware
-(Identify the computer hardware and network requirements needed to complete test activities.)
+Processor speed: 1.5 Ghz or faster  
+Memory:	1 GB or more  
+Free disk space: 1 GB or more  
 
 ## 8.2 Software
 (Identify the software requirements needed to complete testing activities.)
+Eclipse IDE (Oxygen)  
+Java 8 or above  
+JUnit 4  
+ant  
 
 ## 8.3 Security
-(Identify the testing environment security and asset protection requirements.)
+N/A  
 
 ## 8.4 Tools
-(Identify the special software tools, techniques, and methodologies employed in the testing efforts. The purpose and use of each tool shall be described. Plans for the acquisition, training, support, and qualification for each tool or technique.)
+See [Additional Tools Used Per Person](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person) and [Global Tools Used](https://github.com/Tayham/FreeCol/wiki/Global-Tools-Used)  
 
 ## 8.5 Risks and Assumptions
-(Identify significant constraints on testing such as test item availability, test resource availability, and time constraints. Identify the risks and assumptions associated with testing tasks including schedule, resources, approach and documentation. Specify a contingency plan for each risk factor.)
+Time Constraints: Only 8 weeks to work on testing  
+Other Constraints: Didn't write the software so we don't understand all of the code.  
+Risks: Could break software  
 
 # 9. Change Management Procedures
 (Identify the software test plan change management process. Define the change initiation, change review, and change authorization process.) 
