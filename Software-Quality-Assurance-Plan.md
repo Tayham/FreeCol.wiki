@@ -83,7 +83,6 @@ Author: Tyler Howard
 
 
 
-
 Table of Contents
 
 1. Introduction	
@@ -95,13 +94,6 @@ Table of Contents
 7. Testing Process	
 8. Environmental Requirements	
 9. Change Management Procedures	
-
-	
-
-
-
-
-
 
 
 
@@ -119,8 +111,10 @@ The Software Test Plan (STP) is designed to prescribe the scope, approach, resou
 ## 1.1 Objectives 
 (Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.) 
 
+The objectives of the testing activites being conducted are to use quantitative, technical and practical testing methods and tools to improve the overall quality of this large scale project and to test some of the components in order to ensure proper functionality. Deliverables include higher quality code and a new feature implemented into the software. 
+
 ## 1.2 Testing Strategy 
-Testing is the process of analyzing a software item to detect the differences between existing and required conditions and to evaluate the features of the software item. (This may appear as a specific document (such as a Test Specification), or it may be part of the organization's standard test approach. For each level of testing, there should be a test plan and an appropriate set of deliverables. The test strategy should be clearly defined and the Software Test Plan acts as the high-level test plan. Specific testing activities will have their own test plan. Refer to section 5 of this document for a detailed list of specific test plans.)
+See [Test Plan Steps](https://github.com/Tayham/FreeCol/wiki/Test-Plan---Steps)
 
 Specific test plan components include:
 * Purpose for this level of test,
