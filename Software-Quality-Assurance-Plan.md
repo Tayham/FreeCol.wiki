@@ -29,56 +29,56 @@ Document History and Distribution
 
 1. Revision History
 
-Revision #: 1
-Revision Date: 4/30/2018
+Revision #: 1  
+Revision Date: 4/30/2018  
 Description of Change: Refactered SimpleZipped Animation.  
 Author: Taylor Hamilton
 
 
-Revision #: 2
-Revision Date: 5/1/2018
+Revision #: 2  
+Revision Date: 5/1/2018  
 Description of Change: Refactored code using SonarLint and Unnecessary Code Detector.  
 Author: Aman Patel
 
 
-Revision #: 3
-Revision Date: 5/2/2018
+Revision #: 3  
+Revision Date: 5/2/2018  
 Description of Change: Reformmatted Code for Easier Reading. Ran JArchitect and Generated a Report. Ran CodePro Audit and fixed some minor issues.   
 Author: Taylor Hamilton
 
 
-Revision #: 4
-Revision Date: 5/7/2018
+Revision #: 4  
+Revision Date: 5/7/2018  
 Description of Change: Used SpotBugs, UCDetector, SonarLint to refactor classes.
 Author: Matt Krause
 
 
-Revision #: 5
-Revision Date: 5/8/2018
+Revision #: 5  
+Revision Date: 5/8/2018  
 Description of Change: Added documentation for lone semicolon's in if statements and for loops.  
 Author: Taylor Hamilton, Aman Patel
 
 
-Revision #: 6
-Revision Date: 5/9/2018
+Revision #: 6  
+Revision Date: 5/9/2018  
 Description of Change: Refactored common.sound.package, common.util.package, and method names. 
 Author: Tyler Howard
 
 
-Revision #: 7
-Revision Date: 5/11/2018
+Revision #: 7  
+Revision Date: 5/11/2018  
 Description of Change: Refactored classes in models package using the built-in eclipse cleanup tool.
 Author: Taylor Hamilton
 
 
-Revision #: 8
-Revision Date: 5/12/2018
+Revision #: 8  
+Revision Date: 5/12/2018  
 Description of Change: Created test cases for a few classes in the model package using code pro.
 Author: Aman Patel
 
 
-Revision #: 9
-Revision Date: 5/13/2018
+Revision #: 9  
+Revision Date: 5/13/2018  
 Description of Change: Refactored packages common.resources and common.option. Also generated regression tests for model package using randoop.
 Author: Tyler Howard
 
