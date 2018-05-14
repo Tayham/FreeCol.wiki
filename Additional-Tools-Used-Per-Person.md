@@ -13,9 +13,7 @@ UCDetector
 ***
 
 **Tyler**  
-
 Randoop
-
 AutomaticRefactor
     
 
