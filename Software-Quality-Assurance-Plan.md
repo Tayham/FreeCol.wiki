@@ -199,7 +199,7 @@ Free disk space: 1 GB or more
 Eclipse IDE (Oxygen)  
 Java 8 or above  
 JUnit 4  
-ant  
+ANT  
 
 ## 8.3 Security
 N/A  
