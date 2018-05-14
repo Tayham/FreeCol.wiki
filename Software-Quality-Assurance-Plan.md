@@ -109,24 +109,10 @@ The Introduction section of the Software Test Plan (STP) provides an overview of
 The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
 
 ## 1.1 Objectives 
-(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.) 
-
 The objectives of the testing activites being conducted are to use quantitative, technical and practical testing methods and tools to improve the overall quality of this large scale project and to test some of the components in order to ensure proper functionality. Deliverables include higher quality code and a new feature implemented into the software. 
 
 ## 1.2 Testing Strategy 
 See [Test Plan Steps](https://github.com/Tayham/FreeCol/wiki/Test-Plan---Steps)
-
-Specific test plan components include:
-* Purpose for this level of test,
-* Items to be tested,
-* Features to be tested,
-* Features not to be tested,
-* Management and technical approach,
-* Pass / Fail criteria,
-* Individual roles and responsibilities,
-* Milestones, 
-* Schedules, and
-* Risk assumptions and constraints.
 
 ## 1.3 Scope 
 (Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)
