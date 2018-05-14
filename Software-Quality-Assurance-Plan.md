@@ -128,7 +128,7 @@ Testing will be performed at several points in the life cycle as the product is 
 * Verification and validation plans.) 
 
 ## 2.1 Program Modules  
-Each developer is responsible for a number of packages which can be seen [here](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). The developers will examine the packages and determine whether or not testing and code quality improvement is viable.  Developers will solely generate test cases for the modules package due to its high importance.
+Each developer is responsible for a number of [packages](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). The developers will examine the packages and determine whether or not testing and code quality improvement is viable.  Developers will solely generate test cases for the modules package due to its high importance.
 		
 ## 2.2 User Procedures 
 (Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)
