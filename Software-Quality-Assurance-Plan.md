@@ -26,8 +26,7 @@ Version: (9)	Date: (05/13/2018)
 Document History and Distribution
 
 
-
-1. Revision History
+Revision History
 
 Revision #: 1  
 Revision Date: 4/30/2018  
@@ -81,16 +80,6 @@ Revision #: 9
 Revision Date: 5/13/2018  
 Description of Change: Refactored packages common.resources and common.option. Also generated regression tests for model package using randoop.  
 Author: Tyler Howard
-
-
-
-
-
-
-
-
-
-
 
 
 
