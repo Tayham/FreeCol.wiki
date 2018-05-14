@@ -190,7 +190,8 @@ Each developer is responsible for a number of [packages](https://github.com/Tayh
 # 8. Environmental Requirements
 (Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
 
-## 8.1 Hardware
+## 8.1 Hardware  
+PC or Mac  
 Processor speed: 1.5 Ghz or faster  
 Memory:	1 GB or more  
 Free disk space: 1 GB or more  
