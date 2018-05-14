@@ -196,7 +196,6 @@ Memory:	1 GB or more
 Free disk space: 1 GB or more  
 
 ## 8.2 Software
-(Identify the software requirements needed to complete testing activities.)
 Eclipse IDE (Oxygen)  
 Java 8 or above  
 JUnit 4  
