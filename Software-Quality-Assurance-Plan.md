@@ -101,7 +101,7 @@ See [Test Plan Steps](https://github.com/Tayham/FreeCol/wiki/Test-Plan---Steps)
 Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
 
 ## 1.5 Definitions and Acronyms 
-(Specify definitions of all terms and agency acronyms required to properly interpret the Software Test Plan. Reference may be made to the Glossary of Terms on the IRMC web page.) 
+N/A   
 
 # 2. Test Items
 * (Specify the test items included in the plan. Supply references to the following item documentation:
@@ -188,7 +188,6 @@ Each developer is responsible for a number of [packages](https://github.com/Tayh
 (When planning and scheduling testing activities, it must be recognized that the testing process is iterative based on the testing task dependencies.)
 
 # 8. Environmental Requirements
-(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
 
 ## 8.1 Hardware  
 PC or Mac  
