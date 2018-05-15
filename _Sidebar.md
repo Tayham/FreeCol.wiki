@@ -1,4 +1,4 @@
-## Table of Contents
+## Software Quality Assurance Plan
 1. [Introduction](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#1-introduction)
 2. [Test Items](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#2-test-items)
 3. [Features To Be Tested](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#3-features-to-be-tested)
