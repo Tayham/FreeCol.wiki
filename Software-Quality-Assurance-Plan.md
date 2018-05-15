@@ -101,14 +101,14 @@ The objectives of the testing activites being conducted are to use quantitative,
 See [Test Plan Steps](https://github.com/Tayham/FreeCol/wiki/Test-Plan---Steps)
 
 ## 1.3 Scope 
-(Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)
-Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
+
+Due to the large size and complexity of the code base, our team determined that we should divide the packages between us equally (See [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member)). Each member would then investigate their respective packages to determine whether their packages should be contained within the scope of testing. Once this process was concluded we determined to limit our scope to mainly the models package due to the high cyclomatic complexity and the high amount of references to the package.
 
 ## 1.5 Definitions and Acronyms 
 N/A   
 
 # 2. Test Items
-* (Specify the test items included in the plan. Supply references to the following item documentation:
+<!--- * (Specify the test items included in the plan. Supply references to the following item documentation:
 * Requirements specification,
 * Design specification,
 * Users guide,
@@ -116,13 +116,22 @@ N/A
 * Installation guide,
 * Features (availability, response time),
 * Defect removal procedures, and
-* Verification and validation plans.) 
+* Verification and validation plans.) --->
 
 ## 2.1 Program Modules  
-Each developer is responsible for a number of [packages](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). The developers will examine the packages and determine whether or not testing and code quality improvement is viable.  Developers will solely generate test cases for the modules package due to its high importance.
+<!--- Each developer is responsible for a number of [packages](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). The developers will examine the packages and determine whether or not testing and code quality improvement is viable.  Developers will solely generate test cases for the modules package due to its high importance. --->
+* net.sf.freecol
+  * Analyzed Cyclomatic Complexity for sub-packages
+  * Analyzed Reference Amounts for sub-packages
+  * Standardized the format of the code base for consistency
+  * Utilized tools to detect bugs and other abnormalities in the code base
+* src.net.sf.freecool.common.model
+  * Extracted methods to reduce Cyclomatic Complexity (where applicable)
+  * Generated test cases for the necessary classes
+ 
 		
 ## 2.2 User Procedures 
-(Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)
+After a modification on the code base has been preformed the modifier will then build and launch the application ensuring that the applications builds properly and functions properly. The modifier will then update the [Class Refactoring Form](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing) and add comments where necessary.
 
 # 3. Features To Be Tested
 (Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)
