@@ -1,0 +1,10 @@
+## Table of Contents
+1. [Introduction](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#1-introduction)
+2. [Test Items](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#2-test-items)
+3. [Features To Be Tested](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#3-features-to-be-tested)
+4. [Features Not To Be Tested](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#4-features-not-to-be-tested)
+5. [Approach](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#5-approach)
+6. [Pass / Fail Criteria](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#6--pass--fail-criteria)
+7. [Testing Process](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#7-testing-process)
+8. [Environmental Requirements](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#8-environmental-requirements)
+9. [Change Management Procedures](https://github.com/Tayham/FreeCol/wiki/Software-Quality-Assurance-Plan#9-change-management-procedures)
