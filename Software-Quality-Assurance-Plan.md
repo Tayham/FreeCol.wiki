@@ -131,7 +131,7 @@ N/A
  
 		
 ## 2.2 User Procedures 
-After a modification on the code base has been preformed the modifier will then build and launch the application ensuring that the applications builds properly and functions properly. The modifier will then update the [Class Refactoring Form](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing) and add comments where necessary.
+After a modification on the code base has been performed the person who modified the code (modifier) will then build and launch the application ensuring that the applications builds properly and functions properly. The modifier will then update the [Class Refactoring Form](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing) and add comments where necessary. If the modification contributes towards an issue the modifier will also ensure that the commit will be formatted properly so it can be linked to said issue.
 
 # 3. Features To Be Tested
 (Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)
