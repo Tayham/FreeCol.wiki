@@ -8,7 +8,7 @@
 # Software Quality Assurance Plan
 
 
-Version: (9)	Date: (05/13/2018)
+Version: (10)	Date: (05/14/2018)
 
 Document History and Distribution
 
@@ -68,6 +68,10 @@ Revision Date: 5/13/2018
 Description of Change: Refactored packages common.resources and common.option. Also generated regression tests for model package using randoop.  
 Author: Tyler Howard
 
+Revision #: 10  
+Revision Date: 5/14/2018  
+Description of Change: Added the mountain creation feature which allows the user to create a mountain on a flat tile in the world.
+Author: Matt Krause
 
 
 Table of Contents
