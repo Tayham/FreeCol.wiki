@@ -138,7 +138,9 @@ After a modification on the code base has been performed the person who modified
 	
 
 # 4. Features Not To Be Tested
-(Identify all features and specific combinations of features that will not be tested along with the reasons.)
+* Server / Multiplayer Features - were not tested due to lack of necessary resources to test a multiplayer environment
+* Main Menu - was not tested due to not being referenced enough to be prioritized in testing
+* Lower Level Functions i.e. sound, animations, and resources - were not tested due to the added complexity of writing tests for these functions (having to mock objects) being determined to not be worth the extra effort
 		
 # 5. Approach
 (Describe the overall approaches to testing. The approach should be described in sufficient detail to permit identification of the major testing tasks and estimation of the time required to do each task. Identify the types of testing to be performed along with the methods and criteria to be used in performing test activities. Describe the specific methods and procedures for each type of testing. Define the detailed criteria for evaluating the test results.)
