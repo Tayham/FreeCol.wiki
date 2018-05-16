@@ -175,7 +175,7 @@ An element has passed testing if the same test succeeds after the change has bee
 When Running JArchitect we found that the model package accounted for a lot of core functionality. From then we decided to suspend testing on other elements and to focus solely on src.net.sf.freecool.common.model.
 
 ## 6.2 Resumption Criteria
-After fully testing the model package, we may resume testing on other components. 
+After fully testing the model package, we may resume testing on other components once all test cases pass. 
 
 ## 6.3 Approval Criteria
 In order for test approval, all test cases must pass and the game should function as normal. 
