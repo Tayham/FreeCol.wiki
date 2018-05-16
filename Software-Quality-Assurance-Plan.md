@@ -177,10 +177,10 @@ After fully testing the model package, we may resume testing on other components
 In order for test approval, all test cases must pass and the game should function as normal. 
 
 # 7. Testing Process 
-Additional Test Cases can be found in the tests/towson folder and are incorporated into the build  
-Code has been extensively refactored using a variety of tools including SonarLint, AutoRefactor, CodePro, manual extraction, and many others..  
-Implemented JavaDocs, Testing Reports, and JArchitect visualizations of complexity which are all located in their corresponding folders in the build directory.  
-Adding a cool feature that lets you build mountains anywhere. Who doesn't like an unfair tactical advantage?  
+* Additional Test Cases can be found in the tests/towson folder and are incorporated into the build  
+* Code has been extensively refactored using a variety of tools including SonarLint, AutoRefactor, CodePro, manual extraction, and many others..  
+* Implemented JavaDocs, Testing Reports, and JArchitect visualizations of complexity which are all located in their corresponding folders in the build directory.  
+* Adding a cool feature that lets you build mountains anywhere. Who doesn't like an unfair tactical advantage?  
 
 ## 7.1 Test Deliverables
 Test case results can be found in build/report/index.html. The refactored and newly featured program can be executed via FreeColRefactored.jar.
