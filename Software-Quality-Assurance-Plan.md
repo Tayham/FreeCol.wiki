@@ -190,10 +190,10 @@ In order for test approval, all test cases must pass and the game should functio
 (Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)
 
 ## 7.3 Responsibilities
-Each group member was responsible for using two tools in order to improve the overall quality of the software. These tools would be used on the packages they are [assinged](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). We used a spreadsheet to track each individual's progress on their package wwhich can be found [here](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing).
+Each group member was responsible for using two tools in order to improve the overall quality of the software. These tools would be used on the packages they are [assigned](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). We used a spreadsheet to track each individual's progress on their package wwhich can be found [here](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing).
 
 ## 7.4 Resources
-Each group members packages which they are responsible for are located in [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member) and tools used by each member can be found [here](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person)
+Each group members packages which they are responsible for are located in [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member) and tools used by each member can be found [here](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person).
 
 ## 7.5 Schedule
 Weeks 1-3: Determine package dependencies and conduct refactorings
