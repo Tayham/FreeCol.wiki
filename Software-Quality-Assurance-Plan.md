@@ -144,7 +144,7 @@ After using tools to determine which modules would be best fit for testing, our 
 		
 # 5. Approach
 ## 5.1 Component Testing 
-Previously implemented test cased all passed prior to and after our refactorings/additions. Tests can be run using `ant testall`.
+Previously implemented test cases all passed prior to and after our refactorings/additions. Tests can be run using `ant testall`.
  
 ## 5.2 Integration Testing 
 Tests have been conducted and passed on multiple hardware devices as well as on both the Windows 10 and MacOS High Sierra operating systems.	 
@@ -169,16 +169,16 @@ We selected a random person to play our game and check for any bugs or faults.
 		
 
 # 6.  Pass / Fail Criteria
-(Specify the criteria to be used to determine whether each item has passed or failed testing.)
-
+An element has passed testing if the same test succeeds after the change has been implemented. This can be accomplished through regression testing.
+  
 ## 6.1 Suspension Criteria
-(Specify the criteria used to suspend all or a portion of the testing activity on test items associated with the plan.)
+When Running JArchitect we found that the model package accounted for a lot of core functionality. From then we decided to suspend testing on other elements and to focus solely on src.net.sf.freecool.common.model.
 
 ## 6.2 Resumption Criteria
-(Specify the conditions that need to be met to resume testing activities after suspension. Specify the test items that must be repeated when testing is resumed.)
+After fully testing the model package, we may resume testing on other components. 
 
 ## 6.3 Approval Criteria
-(Specify the conditions that need to be met to approve test results. Define the formal testing approval process.)
+In order for test approval, all test cases must pass and the game should function as normal. 
 
 # 7. Testing Process
 (Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.) 
