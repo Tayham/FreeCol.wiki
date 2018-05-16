@@ -90,10 +90,6 @@ Table of Contents
 
 
 # 1. Introduction
-The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP.
-
-The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
-
 ## 1.1 Objectives 
 The objectives of the testing activites being conducted are to use quantitative, technical and practical testing methods and tools to improve the overall quality of this large scale project and to test some of the components in order to ensure proper functionality. Deliverables include higher quality code and a new feature implemented into the software. 
 
