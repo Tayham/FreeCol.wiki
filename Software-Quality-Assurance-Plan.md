@@ -147,25 +147,25 @@ After using tools to determine which modules would be best fit for testing, our 
 Previously implemented test cased all passed prior to and after our refactorings/additions. Tests can be run using `ant testall`.
  
 ## 5.2 Integration Testing 
-(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)	 
+Tests have been conducted and passed on multiple hardware devices as well as on both the Windows 10 and MacOS High Sierra operating systems.	 
 
 ## 5.3 Interface Testing 
-(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
+Interface testing has been done on numerous monitors, screen sizes, and resolutions to ensure game playback has not been hindered. 
 	
 ## 5.4 Security Testing
-(Testing done to ensure that the application systems control and auditability features of the application are functional.)
+Since game plays offline, security testing has not been conducted. 
 
 ## 5.5 Performance Testing
-(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability)).
+After making our changes, we played the game for a few sessions in order to ensure smooth gameplay.  
 
 ## 5.6 Regression Testing
-(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)
+Existing unit tests were ran and all passed after our refactorings were made. All previous functionality seems stable.
 
 ## 5.7 Acceptance Testing
-(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)
+After making our changes, we played the game and everything ran properly. 
 
 ## 5.8 Beta Testing
-(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)
+We selected a random person to play our game and check for any bugs or faults.  
 		
 
 # 6.  Pass / Fail Criteria
