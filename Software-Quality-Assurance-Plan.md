@@ -180,14 +180,17 @@ After fully testing the model package, we may resume testing on other components
 ## 6.3 Approval Criteria
 In order for test approval, all test cases must pass and the game should function as normal. 
 
-# 7. Testing Process
-(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.) 
+# 7. Testing Process 
+Additional Test Cases can be found in the tests/towson folder and are incorporated into the build  
+Code has been extensively refactored using a variety of tools including SonarLint, AutoRefactor, CodePro, manual extraction, and many others..  
+Implemented JavaDocs, Testing Reports, and JArchitect visualizations of complexity which are all located in their corresponding folders in the build directory.  
+Adding a cool feature that lets you build mountains anywhere. Who doesn't like an unfair tactical advantage?  
 
 ## 7.1 Test Deliverables
-(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)
+Test case results can be found in build/report/index.html. The refactored and newly featured program can be executed via FreeColRefactored.jar.
 
 ## 7.2 Testing Tasks
-(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)
+In order to prepare and perform the testing activities, we had to install the majority of our plugins and tools via the eclipse marketplace. Other software such as JArchitect and Randoop had to be installed and ran outside of eclipse's scope. 
 
 ## 7.3 Responsibilities
 Each group member was responsible for using two tools in order to improve the overall quality of the software. These tools would be used on the packages they are [assigned](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). We used a spreadsheet to track each individual's progress on their package wwhich can be found [here](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing).
