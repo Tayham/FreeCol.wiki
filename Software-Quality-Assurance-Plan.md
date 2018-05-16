@@ -228,4 +228,4 @@ Other Constraints: Didn't write the software so we don't understand all of the c
 Risks: Could break software  
 
 # 9. Change Management Procedures
-(Identify the software test plan change management process. Define the change initiation, change review, and change authorization process.) 
+Each group member utilized two additional refactoring tools inorder to increase the quality of code. Using these tools allowed for more efficient debugging and refactoring. 
