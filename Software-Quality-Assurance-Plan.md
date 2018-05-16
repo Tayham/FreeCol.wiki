@@ -190,14 +190,15 @@ In order for test approval, all test cases must pass and the game should functio
 (Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)
 
 ## 7.3 Responsibilities
-(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)
+Each group member was responsible for using two tools in order to improve the overall quality of the software. These tools would be used on the packages they are [assinged](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). We used a spreadsheet to track each individual's progress on their package wwhich can be found [here](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing).
 
 ## 7.4 Resources
-(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)
+Each group members packages which they are responsible for are located in [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member) and tools used by each member can be found [here](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person)
 
 ## 7.5 Schedule
-(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)
-(When planning and scheduling testing activities, it must be recognized that the testing process is iterative based on the testing task dependencies.)
+Weeks 1-3: Determine package dependencies and conduct refactorings
+Weeks 4-6: Continue refactoring and implement test cases
+Weeks 7-8: Implement new feature
 
 # 8. Environmental Requirements
 
