@@ -192,12 +192,12 @@ In order to prepare and perform the testing activities, we had to install the ma
 Each group member was responsible for using two tools in order to improve the overall quality of the software. These tools would be used on the packages they are [assigned](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member). We used a spreadsheet to track each individual's progress on their package which can be found [here](https://docs.google.com/spreadsheets/d/1YKwRu6nWQ_7-jexYQNglseNkphzC0GdxvQHSiRqY2zw/edit?usp=sharing).
 
 ## 7.4 Resources
-Each group members packages which they are responsible for are located in [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member) and tools used by each member can be found [here](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person).
+Each group member's packages which they are responsible for are located in [Packages Per Member](https://github.com/Tayham/FreeCol/wiki/Packages-Per-Member) and tools used by each member can be found [here](https://github.com/Tayham/FreeCol/wiki/Additional-Tools-Used-Per-Person).
 
 ## 7.5 Schedule
-Weeks 1-3: Determine package dependencies and conduct refactorings
-Weeks 4-6: Continue refactoring and implement test cases
-Weeks 7-8: Implement new feature and finalize build process
+Weeks 1-3: Determine package dependencies and conduct refactorings  
+Weeks 4-6: Continue refactoring and implement test cases  
+Weeks 7-8: Implement new feature and finalize build process  
 
 # 8. Environmental Requirements
 
